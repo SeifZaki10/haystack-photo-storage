@@ -1,0 +1,9 @@
+venv/
+**/__pycache__/
+*.pyc
+.git/
+store1_data/
+store2_data/
+store_data/
+*.png
+*.webp

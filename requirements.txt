@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+requests
+psycopg2-binary
+redis
+Pillow
+prometheus-client

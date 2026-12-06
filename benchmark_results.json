@@ -1,0 +1,26 @@
+[
+    {
+        "experiment": "With Photo Cache",
+        "successful_reads": 200,
+        "failed_reads": 0,
+        "p50_ms": 75.83,
+        "p99_ms": 168.13,
+        "throughput": 187.01,
+        "cache_hits": 151.0,
+        "cache_misses": 49.0,
+        "store_reads": 49.0,
+        "cache_hit_rate": 75.5
+    },
+    {
+        "experiment": "Without Photo Cache",
+        "successful_reads": 200,
+        "failed_reads": 0,
+        "p50_ms": 7947.82,
+        "p99_ms": 23490.11,
+        "throughput": 1.6,
+        "cache_hits": 0.0,
+        "cache_misses": 200.0,
+        "store_reads": 200.0,
+        "cache_hit_rate": 0.0
+    }
+]
